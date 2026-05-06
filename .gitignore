@@ -1,0 +1,25 @@
+# Vídeo de apresentação hospedado no Google Drive (link no README)
+05_video_presentation.MOV
+*.mov
+*.MOV
+*.mp4
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+
+# Editores
+.vscode/
+.idea/
+*.swp
+
+# Ambiente virtual
+venv/
+.venv/
+env/
